@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI Project Architect"
+  short_description: "Help with AI Project Architect tasks"
+  default_prompt: "Use $ai-project-architect to decompose this AI project into a verifiable, stage-gated development plan."
